@@ -1,0 +1,369 @@
+--------- beginning of main
+01-12 00:04:00.208 D/AndroidRuntime( 8125): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-12 00:04:00.231 I/AndroidRuntime( 8125): Using default boot image
+01-12 00:04:00.231 I/AndroidRuntime( 8125): Leaving lock profiling enabled
+01-12 00:04:00.233 I/app_process( 8125): Core platform API reporting enabled, enforcing=false
+01-12 00:04:00.233 I/app_process( 8125): Using CollectorTypeCMC GC.
+01-12 00:04:00.665 D/nativeloader( 8125): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+01-12 00:04:00.766 D/nativeloader( 8125): Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+01-12 00:04:00.766 D/app_process( 8125): u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+01-12 00:04:00.766 D/app_process( 8125): I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+01-12 00:04:00.775 D/nativeloader( 8125): Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+01-12 00:04:00.780 D/nativeloader( 8125): Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+01-12 00:04:00.782 W/app_process( 8125): Unexpected CPU variant for x86: x86_64.
+01-12 00:04:00.782 W/app_process( 8125): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+01-12 00:04:00.843 D/nativeloader( 8125): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+01-12 00:04:00.843 D/AndroidRuntime( 8125): Calling main entry com.android.commands.monkey.Monkey
+01-12 00:04:00.849 D/nativeloader( 8125): Load /system/lib64/libmonkey_jni.so using ns default for caller /system/framework/monkey.jar in same partition (is_bridged=0): ok
+01-12 00:04:00.850 W/Monkey  ( 8125): args: [-p, org.school.cardamage, -c, android.intent.category.LAUNCHER, 1]
+01-12 00:04:00.855 I/AconfigPackage( 8125): android.media.swcodec.flags is mapped to com.android.media.swcodec
+01-12 00:04:00.855 I/AconfigPackage( 8125): com.google.android.settings.simplemode.flags is mapped to system_ext
+01-12 00:04:00.855 I/AconfigPackage( 8125): com.google.android.systemui is mapped to system_ext
+01-12 00:04:00.856 I/AconfigPackage( 8125): com.google.android.apps.nexuslauncher is mapped to system_ext
+01-12 00:04:00.857 I/AconfigPackage( 8125): com.android.settings.accessibility is mapped to system_ext
+01-12 00:04:00.857 I/AconfigPackage( 8125): com.android.settings.flags is mapped to system_ext
+01-12 00:04:00.857 I/AconfigPackage( 8125): com.google.android.apps.miphone.aiai.matchmaker.overview.ui is mapped to system_ext
+01-12 00:04:00.857 I/AconfigPackage( 8125): com.google.android.settings.flags is mapped to system_ext
+01-12 00:04:00.858 I/AconfigPackage( 8125): com.android.launcher3 is mapped to system_ext
+01-12 00:04:00.858 I/AconfigPackage( 8125): com.android.wallpaper is mapped to system_ext
+01-12 00:04:00.859 I/AconfigPackage( 8125): com.android.settings.media_drm is mapped to system_ext
+01-12 00:04:00.859 I/AconfigPackage( 8125): com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+01-12 00:04:00.859 I/AconfigPackage( 8125): com.android.settings.keyboard is mapped to system_ext
+01-12 00:04:00.859 I/AconfigPackage( 8125): com.android.server.policy.feature.flags is mapped to system_ext
+01-12 00:04:00.859 I/AconfigPackage( 8125): com.android.settings.factory_reset is mapped to system_ext
+01-12 00:04:00.859 I/AconfigPackage( 8125): com.google.android.haptics.flags is mapped to system_ext
+01-12 00:04:00.860 I/AconfigPackage( 8125): com.android.permission.flags is mapped to com.android.permission
+01-12 00:04:00.860 I/AconfigPackage( 8125): com.android.icu is mapped to com.android.i18n
+01-12 00:04:00.861 I/AconfigPackage( 8125): com.android.appsearch.flags is mapped to com.android.appsearch
+01-12 00:04:00.861 I/AconfigPackage( 8125): android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+01-12 00:04:00.861 I/AconfigPackage( 8125): android.provider.flags is mapped to com.android.configinfrastructure
+01-12 00:04:00.861 I/AconfigPackage( 8125): com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+01-12 00:04:00.862 I/AconfigPackage( 8125): com.android.nfc.flags is mapped to system
+01-12 00:04:00.862 I/AconfigPackage( 8125): android.app.admin.flags is mapped to system
+01-12 00:04:00.862 I/AconfigPackage( 8125): android.database.sqlite is mapped to system
+01-12 00:04:00.862 I/AconfigPackage( 8125): com.android.providers.calendar is mapped to system
+01-12 00:04:00.863 I/AconfigPackage( 8125): com.android.server.power.feature.flags is mapped to system
+01-12 00:04:00.863 I/AconfigPackage( 8125): com.android.media.performance.flags is mapped to system
+01-12 00:04:00.863 I/AconfigPackage( 8125): android.app.contextualsearch.flags is mapped to system
+01-12 00:04:00.863 I/AconfigPackage( 8125): android.app.ondeviceintelligence.flags is mapped to system
+01-12 00:04:00.863 I/AconfigPackage( 8125): com.android.media.projection.flags is mapped to system
+01-12 00:04:00.863 I/AconfigPackage( 8125): android.companion is mapped to system
+01-12 00:04:00.864 I/AconfigPackage( 8125): android.service.controls.flags is mapped to system
+01-12 00:04:00.864 I/AconfigPackage( 8125): com.android.text.flags is mapped to system
+01-12 00:04:00.864 I/AconfigPackage( 8125): com.android.providers.contactkeys.flags is mapped to system
+01-12 00:04:00.864 I/AconfigPackage( 8125): com.android.intentresolver is mapped to system
+01-12 00:04:00.864 I/AconfigPackage( 8125): android.companion.virtualdevice.flags is mapped to system
+01-12 00:04:00.864 I/AconfigPackage( 8125): android.uprobestats.flags is mapped to system
+01-12 00:04:00.864 I/AconfigPackage( 8125): com.android.net.thread.platform.flags is mapped to system
+01-12 00:04:00.865 I/AconfigPackage( 8125): android.view.contentprotection.flags is mapped to system
+01-12 00:04:00.865 I/AconfigPackage( 8125): com.android.server.dreams is mapped to system
+01-12 00:04:00.865 I/AconfigPackage( 8125): com.android.graphics.surfaceflinger.flags is mapped to system
+01-12 00:04:00.865 I/AconfigPackage( 8125): com.android.hardware.input is mapped to system
+01-12 00:04:00.865 I/AconfigPackage( 8125): android.sdk is mapped to system
+01-12 00:04:00.865 I/AconfigPackage( 8125): com.android.input.flags is mapped to system
+01-12 00:04:00.865 I/AconfigPackage( 8125): android.tracing is mapped to system
+01-12 00:04:00.865 I/AconfigPackage( 8125): com.android.server.biometrics is mapped to system
+01-12 00:04:00.866 I/AconfigPackage( 8125): android.view.contentcapture.flags is mapped to system
+01-12 00:04:00.866 I/AconfigPackage( 8125): android.app.job is mapped to system
+01-12 00:04:00.866 I/AconfigPackage( 8125): android.content.res is mapped to system
+01-12 00:04:00.866 I/AconfigPackage( 8125): android.net.platform.flags is mapped to system
+01-12 00:04:00.866 I/AconfigPackage( 8125): com.android.aconfig.flags is mapped to system
+01-12 00:04:00.866 I/AconfigPackage( 8125): com.android.graphics.flags is mapped to system
+01-12 00:04:00.866 I/AconfigPackage( 8125): android.server.app is mapped to system
+01-12 00:04:00.866 I/AconfigPackage( 8125): android.speech.flags is mapped to system
+01-12 00:04:00.866 I/AconfigPackage( 8125): com.android.server.stats is mapped to system
+01-12 00:04:00.866 I/AconfigPackage( 8125): android.hardware.biometrics is mapped to system
+01-12 00:04:00.867 I/AconfigPackage( 8125): android.car.feature is mapped to system
+01-12 00:04:00.867 I/AconfigPackage( 8125): android.adpf is mapped to system
+01-12 00:04:00.867 I/AconfigPackage( 8125): android.location.flags is mapped to system
+01-12 00:04:00.867 I/AconfigPackage( 8125): com.android.settingslib.flags is mapped to system
+01-12 00:04:00.868 I/AconfigPackage( 8125): com.android.managedprovisioning.flags is mapped to system
+01-12 00:04:00.868 I/AconfigPackage( 8125): android.app.assist.flags is mapped to system
+01-12 00:04:00.868 I/AconfigPackage( 8125): com.android.server.net is mapped to system
+01-12 00:04:00.868 I/AconfigPackage( 8125): com.android.settingslib.widget.flags is mapped to system
+01-12 00:04:00.868 I/AconfigPackage( 8125): com.android.internal.camera.flags is mapped to system
+01-12 00:04:00.868 I/AconfigPackage( 8125): com.android.hardware.libsensor.flags is mapped to system
+01-12 00:04:00.868 I/AconfigPackage( 8125): com.android.internal.jank is mapped to system
+01-12 00:04:00.868 I/AconfigPackage( 8125): com.android.providers.settings is mapped to system
+01-12 00:04:00.868 I/AconfigPackage( 8125): android.multiuser is mapped to system
+01-12 00:04:00.868 I/AconfigPackage( 8125): com.android.server.power.optimization is mapped to system
+01-12 00:04:00.868 I/AconfigPackage( 8125): com.android.calllogbackup is mapped to system
+01-12 00:04:00.869 I/AconfigPackage( 8125): com.android.media.flags is mapped to system
+01-12 00:04:00.869 I/AconfigPackage( 8125): com.android.server.flags is mapped to system
+01-12 00:04:00.869 I/AconfigPackage( 8125): com.android.graphics.libvulkan.flags is mapped to system
+01-12 00:04:00.869 I/AconfigPackage( 8125): android.app.appfunctions.flags is mapped to system
+01-12 00:04:00.870 I/AconfigPackage( 8125): android.app.smartspace.flags is mapped to system
+01-12 00:04:00.870 I/AconfigPackage( 8125): com.android.providers.contacts.flags is mapped to system
+01-12 00:04:00.870 I/AconfigPackage( 8125): com.android.shell.flags is mapped to system
+01-12 00:04:00.870 I/AconfigPackage( 8125): com.android.media.aaudio is mapped to system
+01-12 00:04:00.870 I/AconfigPackage( 8125): android.hardware.radio is mapped to system
+01-12 00:04:00.871 I/AconfigPackage( 8125): com.google.wear.services.infra.flags is mapped to system
+01-12 00:04:00.871 I/AconfigPackage( 8125): suspend_service.flags is mapped to system
+01-12 00:04:00.871 I/AconfigPackage( 8125): android.media.midi is mapped to system
+01-12 00:04:00.871 I/AconfigPackage( 8125): com.android.libcore.readonly is mapped to system
+01-12 00:04:00.871 I/AconfigPackage( 8125): com.android.settingslib.widget.selectorwithwidgetpreference.flags is mapped to system
+01-12 00:04:00.871 I/AconfigPackage( 8125): android.service.notification is mapped to system
+01-12 00:04:00.871 I/AconfigPackage( 8125): com.android.systemui.shared is mapped to system
+01-12 00:04:00.872 I/AconfigPackage( 8125): android.app.jank is mapped to system
+01-12 00:04:00.872 I/AconfigPackage( 8125): android.app.wearable is mapped to system
+01-12 00:04:00.872 I/AconfigPackage( 8125): com.android.media.audio is mapped to system
+01-12 00:04:00.872 I/AconfigPackage( 8125): android.service.chooser is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): com.android.server.compat is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): com.android.server.alarm is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): com.android.apex.flags is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): android.service.quickaccesswallet is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): android.app.usage is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): com.android.server.accessibility is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): android.app.supervision.flags is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): com.android.server.utils is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): android.chre.flags is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): android.content.flags is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): android.media.codec is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): com.android.internal.os is mapped to system
+01-12 00:04:00.873 I/AconfigPackage( 8125): com.android.nfc.nci.flags is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): android.app is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): android.security.keystore2 is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): android.crashrecovery.flags is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): com.android.tradeinmode.flags is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): android.hardware.flags is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): com.android.server.telecom.flags is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): com.android.settingslib.media.flags is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): com.android.server.policy is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): android.media.audiopolicy is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): com.android.egg.flags is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): com.android.internal.compat.flags is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): android.security is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): android.service.autofill is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): com.example.android.aconfig.demo.flags is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): android.view.flags is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): android.companion.virtual.flags is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): com.android.aconfig_new_storage is mapped to system
+01-12 00:04:00.874 I/AconfigPackage( 8125): com.android.server.feature.flags is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): com.android.systemui is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): com.android.server.power.batterysaver is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): android.widget.flags is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): com.android.media.editing.flags is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): com.android.media.codec.flags is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): com.android.server.powerstats is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): com.android.graphics.egl.flags is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): com.android.media.audioserver is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): com.android.server.deviceidle is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): android.nfc is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): android.permission.flags is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): android.service.voice.flags is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): android.content.pm is mapped to system
+01-12 00:04:00.875 I/AconfigPackage( 8125): com.android.server.power.hint is mapped to system
+01-12 00:04:00.876 I/AconfigPackage( 8125): android.os is mapped to system
+01-12 00:04:00.877 I/AconfigPackage( 8125): android.service.dreams is mapped to system
+01-12 00:04:00.877 I/AconfigPackage( 8125): com.android.graphics.libgui.flags is mapped to system
+01-12 00:04:00.877 I/AconfigPackage( 8125): android.hardware.usb.flags is mapped to system
+01-12 00:04:00.877 I/AconfigPackage( 8125): android.provider is mapped to system
+01-12 00:04:00.877 I/AconfigPackage( 8125): com.android.server.job is mapped to system
+01-12 00:04:00.877 I/AconfigPackage( 8125): com.android.internal.foldables.flags is mapped to system
+01-12 00:04:00.878 I/AconfigPackage( 8125): com.android.internal.telephony.flags is mapped to system
+01-12 00:04:00.878 I/AconfigPackage( 8125): android.webkit is mapped to system
+01-12 00:04:00.878 I/AconfigPackage( 8125): android.credentials.flags is mapped to system
+01-12 00:04:00.878 I/AconfigPackage( 8125): com.android.server.display.feature.flags is mapped to system
+01-12 00:04:00.878 I/AconfigPackage( 8125): com.android.server.notification is mapped to system
+01-12 00:04:00.878 I/AconfigPackage( 8125): android.appwidget.flags is mapped to system
+01-12 00:04:00.878 I/AconfigPackage( 8125): com.android.frameworks.sensorservice.flags is mapped to system
+01-12 00:04:00.878 I/AconfigPackage( 8125): com.android.printspooler.flags is mapped to system
+01-12 00:04:00.878 I/AconfigPackage( 8125): com.android.window.flags is mapped to system
+01-12 00:04:00.879 I/AconfigPackage( 8125): android.adaptiveauth is mapped to system
+01-12 00:04:00.879 I/AconfigPackage( 8125): android.net.wifi.flags is mapped to system
+01-12 00:04:00.879 I/AconfigPackage( 8125): android.media.tv.flags is mapped to system
+01-12 00:04:00.879 I/AconfigPackage( 8125): com.android.server.usb.flags is mapped to system
+01-12 00:04:00.879 I/AconfigPackage( 8125): android.os.vibrator is mapped to system
+01-12 00:04:00.879 I/AconfigPackage( 8125): android.hardware.devicestate.feature.flags is mapped to system
+01-12 00:04:00.879 I/AconfigPackage( 8125): com.android.server.usage is mapped to system
+01-12 00:04:00.879 I/AconfigPackage( 8125): android.server is mapped to system
+01-12 00:04:00.880 I/AconfigPackage( 8125): com.android.wm.shell is mapped to system
+01-12 00:04:00.880 I/AconfigPackage( 8125): android.view.inputmethod is mapped to system
+01-12 00:04:00.880 I/AconfigPackage( 8125): com.android.graphics.hwui.flags is mapped to system
+01-12 00:04:00.880 I/AconfigPackage( 8125): com.android.server.backup is mapped to system
+01-12 00:04:00.880 I/AconfigPackage( 8125): com.android.internal.pm.pkg.component.flags is mapped to system
+01-12 00:04:00.880 I/AconfigPackage( 8125): android.view.accessibility is mapped to system
+01-12 00:04:00.880 I/AconfigPackage( 8125): com.google.wear.sdk is mapped to system
+01-12 00:04:00.880 I/AconfigPackage( 8125): android.media.audio is mapped to system
+01-12 00:04:00.880 I/AconfigPackage( 8125): com.android.server.am is mapped to system
+01-12 00:04:00.881 I/AconfigPackage( 8125): com.android.media.playback.flags is mapped to system
+01-12 00:04:00.881 I/AconfigPackage( 8125): com.android.art.flags is mapped to com.android.art
+01-12 00:04:00.882 I/AconfigPackage( 8125): com.android.libcore is mapped to com.android.art
+01-12 00:04:00.882 I/AconfigPackage( 8125): com.android.media.extractor.flags is mapped to com.android.media
+01-12 00:04:00.883 I/AconfigPackage( 8125): com.android.media.mainline.flags is mapped to com.android.media
+01-12 00:04:00.883 I/AconfigPackage( 8125): com.android.wifi.flags is mapped to com.android.wifi
+01-12 00:04:00.884 I/AconfigPackage( 8125): com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+01-12 00:04:00.884 I/AconfigPackage( 8125): com.android.healthfitness.flags is mapped to com.android.healthfitness
+01-12 00:04:00.884 I/AconfigPackage( 8125): com.google.android.input.twoshay.flags is mapped to vendor
+01-12 00:04:00.885 I/AconfigPackage( 8125): libgooglecamerahal.flags is mapped to vendor
+01-12 00:04:00.885 I/AconfigPackage( 8125): com.android.ipsec.flags is mapped to com.android.ipsec
+01-12 00:04:00.885 I/AconfigPackage( 8125): com.android.nfc.module.flags is mapped to com.android.nfcservices
+01-12 00:04:00.885 I/AconfigPackage( 8125): com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+01-12 00:04:00.886 I/AconfigPackage( 8125): com.android.bluetooth.flags is mapped to com.android.bt
+01-12 00:04:00.886 I/AconfigPackage( 8125): com.android.devicelock.flags is mapped to com.android.devicelock
+01-12 00:04:00.886 I/AconfigPackage( 8125): android.os.profiling is mapped to com.android.profiling
+01-12 00:04:00.886 I/AconfigPackage( 8125): com.android.os.statsd.flags is mapped to com.android.os.statsd
+01-12 00:04:00.887 I/AconfigPackage( 8125): com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+01-12 00:04:00.887 I/AconfigPackage( 8125): com.android.adservices.flags is mapped to com.android.adservices
+01-12 00:04:00.887 I/AconfigPackage( 8125): com.android.sdksandbox.flags is mapped to com.android.adservices
+01-12 00:04:00.887 I/AconfigPackage( 8125): com.android.uwb.flags is mapped to com.android.uwb
+01-12 00:04:00.887 I/AconfigPackage( 8125): com.android.ranging.flags is mapped to com.android.uwb
+01-12 00:04:00.887 I/AconfigPackage( 8125): android.graphics.pdf.flags is mapped to com.android.mediaprovider
+01-12 00:04:00.888 I/AconfigPackage( 8125): com.android.providers.media.flags is mapped to com.android.mediaprovider
+01-12 00:04:00.888 I/AconfigPackage( 8125): android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+01-12 00:04:00.889 I/AconfigPackage( 8125): com.android.net.ct.flags is mapped to com.android.tethering
+01-12 00:04:00.889 I/AconfigPackage( 8125): com.android.net.flags is mapped to com.android.tethering
+01-12 00:04:00.889 I/AconfigPackage( 8125): android.net.vcn is mapped to com.android.tethering
+01-12 00:04:00.889 I/AconfigPackage( 8125): com.android.nearby.flags is mapped to com.android.tethering
+01-12 00:04:00.889 I/AconfigPackage( 8125): android.net.http is mapped to com.android.tethering
+01-12 00:04:00.890 I/AconfigPackage( 8125): com.android.net.thread.flags is mapped to com.android.tethering
+01-12 00:04:00.890 I/AconfigPackage( 8125): com.android.system.virtualmachine.flags is mapped to com.android.virt
+01-12 00:04:00.890 E/FeatureFlagsImplExport( 8125): android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+--------- beginning of kernel
+01-12 00:04:00.880 I/input   (    0): Monkey touch as /devices/virtual/input/input26
+01-12 00:04:00.898 D/EventHub(  750): No input device configuration file found for device 'Monkey touch'.
+01-12 00:04:00.898 I/EventHub(  750): usingClockIoctl=true
+01-12 00:04:00.898 I/EventHub(  750): New device: id=26, fd=662, path='/dev/input/event14', name='Monkey touch', classes=TOUCH | TOUCH_MT, configuration='', keyLayout='', keyCharacterMap='', builtinKeyboard=false, 
+01-12 00:04:00.899 I/InputReader(  750): Device reconfigured: id=26, name='Monkey touch', size 1080x2340, orientation Rotation0, mode DIRECT, display id 0
+01-12 00:04:00.899 I/InputReader(  750): Device added: id=26, eventHubId=26, name='Monkey touch', descriptor='e1fe28b90f915c7d1febbd52c1ef84b3c4cbed9f',sources=TOUCHSCREEN
+--------- beginning of system
+01-12 00:04:00.912 E/WindowManager(  750): Display reconfigured outside of a transition: Display{#0 state=ON size=1080x2340 ROTATION_0}
+01-12 00:04:00.914 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.914 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.915 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.915 W/Monkey  ( 8125):  arg: "-p"
+01-12 00:04:00.915 W/Monkey  ( 8125):  arg: "org.school.cardamage"
+01-12 00:04:00.916 W/Monkey  ( 8125):  arg: "-c"
+01-12 00:04:00.916 W/Monkey  ( 8125):  arg: "android.intent.category.LAUNCHER"
+01-12 00:04:00.916 W/Monkey  ( 8125):  arg: "1"
+01-12 00:04:00.916 W/Monkey  ( 8125): data="org.school.cardamage"
+01-12 00:04:00.916 W/Monkey  ( 8125): data="android.intent.category.LAUNCHER"
+01-12 00:04:00.942 W/ActivityManager(  750): registerReceiverWithFeature: no app for null
+01-12 00:04:00.955 W/ActivityTaskManager(  750): callingPackage for (uid=2000, pid=8125) has no WPC
+01-12 00:04:00.956 V/GrammaticalInflectionUtils(  750): AttributionSource: AttributionSource { uid = 10218, packageName = null, attributionTag = null, token = android.os.Binder@a8e4b5a, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+01-12 00:04:00.957 W/OptProp (  750): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+01-12 00:04:00.957 W/OptProp (  750): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+01-12 00:04:00.957 W/OptProp (  750): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+01-12 00:04:00.957 W/OptProp (  750): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+01-12 00:04:00.959 D/KeyguardService( 1020): setOccluded(false)
+01-12 00:04:00.959 D/KeyguardViewMediator( 1020): setOccluded(false)
+01-12 00:04:00.959 D/KeyguardViewMediator( 1020): handleSetOccluded(false)
+01-12 00:04:00.959 I/ActivityTaskManager(  750): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=org.school.cardamage/org.kivy.android.PythonActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+01-12 00:04:00.960 D/KeyguardViewMediator( 1020): KeyguardViewMediator queue processing message: SET_OCCLUDED
+01-12 00:04:00.960 I/Monkey  ( 8125): Events injected: 1
+01-12 00:04:00.965 V/PythonActivity( 7833): onPause()
+01-12 00:04:00.965 V/SDL     ( 7833): onPause()
+01-12 00:04:00.966 V/PythonActivity( 7833): onResume()
+01-12 00:04:00.966 V/SDL     ( 7833): onResume()
+01-12 00:04:00.967 D/WindowManagerShell( 1020): onActivityRestartAttempt: topActivity=ComponentInfo{org.school.cardamage/org.kivy.android.PythonActivity}, wasVisible=true
+01-12 00:04:00.967 W/DSRotLockSettingsMngr( 1020): Setting is ignored, but no fallback was specified.
+01-12 00:04:00.971 I/Monkey  ( 8125): ## Network stats: elapsed time=15ms (0ms mobile, 0ms wifi, 15ms not connected)
+01-12 00:04:00.974 I/app_process( 8125): System.exit called, status: 0
+01-12 00:04:00.974 I/AndroidRuntime( 8125): VM exiting with result code 0.
+01-12 00:04:00.977 W/DSRotLockSettingsMngr( 1020): Setting is ignored, but no fallback was specified.
+01-12 00:04:00.982 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.982 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.983 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:00.983 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.983 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.983 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.984 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.984 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.984 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:00.984 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.984 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.984 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.985 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.985 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.985 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.985 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.986 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.986 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.986 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.987 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.987 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.987 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:00.987 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.987 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.988 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.988 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.988 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:00.988 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.988 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.990 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.991 I/EventHub(  750): Removing device Monkey touch due to epoll hang-up event.
+01-12 00:04:00.991 I/EventHub(  750): Removed device: path=/dev/input/event14 name=Monkey touch id=26 fd=662 classes=TOUCH | TOUCH_MT
+01-12 00:04:00.991 D/WifiClientModeImpl[19357:wlan0](  750): updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=1 freq=2447 RxLinkSpeed=2
+01-12 00:04:00.991 D/WifiDataStall(  750): tx tput in kbps: 11000
+01-12 00:04:00.991 D/WifiDataStall(  750): rx tput in kbps: 11000
+01-12 00:04:00.991 V/WifiConfigManager(  750): Updating scan detail cache freq=2447 BSSID=00:13:10:85:fe:01 RSSI=-50 for "AndroidWifi"NONE
+01-12 00:04:00.992 D/WifiThroughputPredictor(  750):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+01-12 00:04:00.992 D/WifiThroughputPredictor(  750):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+01-12 00:04:00.992 D/WifiThroughputPredictor(  750):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+01-12 00:04:00.992 D/WifiThroughputPredictor(  750):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+01-12 00:04:00.992 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.993 D/WifiThroughputPredictor(  750):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+01-12 00:04:00.993 D/WifiThroughputPredictor(  750):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+01-12 00:04:00.994 D/WifiThroughputPredictor(  750):  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+01-12 00:04:00.994 D/WifiThroughputPredictor(  750):  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 11
+01-12 00:04:00.994 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.994 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.994 D/WifiScoreCard(  750): BSSID update SIGNAL_POLL ID: 1168469752 SSID: "AndroidWifi", BSSID: 00:13:10:85:fe:01, MAC: 02:15:b2:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 11Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 11Mbps, Frequency: 2447MHz, Net ID: 0, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+01-12 00:04:00.994 D/WifiScoreCard(  750): txRate: 1 txSpeed: 1
+01-12 00:04:00.994 D/WifiScoreCard(  750): network update SIGNAL_POLL "AndroidWifi" ID: 268874650 RSSI -50 txSpeed -1
+01-12 00:04:00.995 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.995 D/WifiClientModeImpl[19357:wlan0](  750):  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 00:13:10:85:fe:01 rssi=-50 f=2447 sc=60 link=1 tx=0.0, 0.0, 0.0 rx=0.0 bcn=0 [on:0 tx:0 rx:0 period:3009] from screen [on:0 period:-1350284957] score=60
+01-12 00:04:00.996 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.996 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.996 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.996 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.997 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.998 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.998 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.998 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.998 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.999 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.999 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.999 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.999 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:00.999 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:01.000 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:01.000 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:01.001 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:01.001 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:01.001 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:01.010 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:01.010 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:01.010 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:01.010 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:01.010 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:01.010 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:01.010 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:01.010 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:01.010 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:01.010 D/BackgroundInstallControlService(  750): Package event received: 0
+01-12 00:04:01.014 I/InputReader(  750): Device removed: id=26, eventHubId=26, name='Monkey touch', descriptor='e1fe28b90f915c7d1febbd52c1ef84b3c4cbed9f', sources=TOUCHSCREEN
+01-12 00:04:01.028 E/WindowManager(  750): Display reconfigured outside of a transition: Display{#0 state=ON size=1080x2340 ROTATION_0}
+01-12 00:04:01.029 I/EventHub(  750): Removing device '/dev/input/event14' due to inotify event
+01-12 00:04:01.031 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:01.031 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:01.031 W/IPCThreadState(  750): Sending oneway calls to frozen process.
+01-12 00:04:01.031 D/TouchInteractionService( 1160): disposeEventHandlers: Reason: Initializing input monitor due to: onTrackpadConnected() instance=156245074
+01-12 00:04:01.032 D/InputMonitorCompat( 1160): Input event receiver for monitor (swipe-up-disp0) disposed
+01-12 00:04:01.032 D/InputMonitorCompat( 1160): Input monitor (swipe-up-disp0) disposed
+01-12 00:04:01.033 D/NavigationModeController( 1020): getCurrentUserContext: contextUser=0 currentUser=0
+01-12 00:04:01.034 W/PermissionService(  750): getPermissionFlags: Unknown user -1
+01-12 00:04:01.034 D/InputMonitorCompat( 1160): Input monitor (swipe-up-disp0) created
+01-12 00:04:01.034 W/PermissionService(  750): getPermissionFlags: Unknown user -1
+01-12 00:04:01.034 D/InputMonitorCompat( 1160): Input event receiver for monitor (swipe-up-disp0) created
+01-12 00:04:01.241 W/AiAiEcho( 1554): LyftNotificationParser Ridesharing ETA not enabled
+01-12 00:04:01.242 I/AiAiEcho( 1554): SmartspaceNotificationPredictor no parser can handle this notification or notification is invalid
+01-12 00:04:01.242 I/NotificationListener( 1160): received notification removed event - android#UserHandle{-1},category=-1
+01-12 00:04:01.494 W/HWUI    ( 1020): Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+01-12 00:04:01.494 W/HWUI    ( 1020): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-12 00:04:01.525 W/HWUI    ( 1020): Image decoding logging dropped!
+01-12 00:04:01.530 W/HWUI    ( 1020): Image decoding logging dropped!
+01-12 00:04:02.822 W/AppOps  (  750): Noting op not finished: uid 10146 pkg com.google.android.gms code 113 startTime of in progress event=1768141305057
+01-12 00:04:02.831 W/AppOps  (  750): Noting op not finished: uid 10146 pkg com.google.android.gms code 79 startTime of in progress event=1768141316393
+01-12 00:04:02.860 I/ActivityScheduler( 1396): nextTriggerTime: 35231376, in 238100ms, detectorType: 39, FULL_TYPE alarmWindowMillis: 80000
+01-12 00:04:03.253 I/logd    (    0): logdr: UID=2000 GID=2000 PID=8144 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns

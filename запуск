@@ -1,0 +1,26 @@
+Ок, вот самый быстрый цикл “пересобрать → установить → запустить” (всё в одном терминале WSL, без лишнего).
+
+1) Перейди в проект и активируй venv
+cd ~/android_clean
+source venv/bin/activate
+
+2) Быстрая пересборка (обычно хватает)
+buildozer -v android debug
+
+3) Установить последний APK и запустить
+APK=$(ls -t bin/*.apk | head -n 1)
+adb install -r "$APK"
+adb shell monkey -p org.school.cardamage -c android.intent.category.LAUNCHER 1
+
+Если изменения “не применились” или менялись зависимости/permissions
+
+Тогда делай так (чуть дольше, но надёжно):
+
+cd ~/android_clean
+source venv/bin/activate
+buildozer android clean
+buildozer -v android debug
+APK=$(ls -t bin/*.apk | head -n 1)
+adb install -r "$APK"
+adb shell monkey -p org.school.cardamage -c android.intent.category.LAUNCHER 1
+Сохраните, например, как install_run_phone.sh в корне проекта (/home/mihan/android_clean), сделайте исполняемым (chmod +x install_run_phone.sh) и запускайте ./install_run_phone.sh.

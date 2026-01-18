@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Buildozer / Android
+.buildozer/
+bin/
+build/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
